@@ -47,6 +47,6 @@ meta-power-bi-project/
 
 **Priyanshu Khandelwal**
 
-LinkedIn: *(Add your LinkedIn profile here)*
+LinkedIn: https://www.linkedin.com/in/priyanshu-khandelwal-7213122b1/
 
 GitHub: https://github.com/Priyanshu-90797
